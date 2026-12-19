@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sre_crimson_count",
+  "version": "${version}",
+  "name": "SRE Crimson Count",
+  "description": "独立中立的深红伯爵（Crimson Count），以及与其绑定生成的吸血鬼猎人。依赖 StarRailExpress 本体。",
+  "authors": ["agmas"],
+  "license": "GPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["org.agmas.crimsoncount.CrimsonCountAddon"],
+    "client": ["org.agmas.crimsoncount.CrimsonCountClient"]
+  },
+  "mixins": ["crimson_count.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "starrailexpress": "*"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sre_red_priest",
+  "version": "${version}",
+  "name": "SRE Red Priest",
+  "description": "红祭司（Red Priest）独立扩展模组。依赖 StarRailExpress 本体。",
+  "authors": ["agmas"],
+  "license": "GPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["org.agmas.redpriest.RedPriestAddon"],
+    "client": ["org.agmas.redpriest.RedPriestClient"]
+  },
+  "mixins": ["red_priest.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "starrailexpress": "*"
+  }
+}
