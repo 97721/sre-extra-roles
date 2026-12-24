@@ -1,0 +1,9 @@
+﻿{
+  "multipart": [
+    {
+      "apply": {
+        "model": "sre_cowboy_roulette_devil:block/devil_roulette_table"
+      }
+    }
+  ]
+}

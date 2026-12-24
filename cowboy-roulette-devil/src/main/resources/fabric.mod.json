@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "sre_cowboy_roulette_devil",
+  "version": "${version}",
+  "name": "SRE Cowboy & Roulette Devil",
+  "description": "西部牛仔（Cowboy）与轮盘恶魔（Roulette Devil）独立扩展模组。依赖 StarRailExpress 本体。",
+  "authors": ["agmas"],
+  "license": "GPL-3.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["org.agmas.extraroles.ExtraRolesAddon"],
+    "client": ["org.agmas.extraroles.ExtraRolesClient"]
+  },
+  "mixins": ["sre_cowboy_roulette_devil.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "starrailexpress": "*"
+  }
+}

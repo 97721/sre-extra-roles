@@ -1,0 +1,38 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.agmas.extraroles.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DomainAreaMixin",
+    "GameUtilsDevilMixin",
+    "GunShootDevilMixin",
+    "ItemEntityDevilMixin",
+    "MapStatusDevilMixin",
+    "MeetingManagerMixin",
+    "ProjectileTargetMixin",
+    "RefugeeDevilMixin",
+    "RoleSkillDevilMixin",
+    "SREPlayerPsychoComponentAccessor",
+    "ShopDuelMixin",
+    "cowboy.CowboyDuelBlackoutMixin",
+    "cowboy.CowboyDuelDeathImmunityMixin",
+    "cowboy.CowboyDuelInventoryMixin",
+    "cowboy.CowboyDuelShotMixin",
+    "roulette.RouletteDevilConnectionMixin",
+    "roulette.RouletteDevilEntityLockMixin",
+    "roulette.RouletteDevilTeleportMixin"
+  ],
+  "client": [
+    "DevilVoicePitchMixin",
+    "MoodIconDevilMixin",
+    "client.ClientAbilityDevilMixin",
+    "RouletteCameraMixin",
+    "RouletteFovMixin",
+    "RouletteHudMixin",
+    "client.cowboy.CowboyVisibilityMixin",
+    "client.roulette.RouletteDevilDispatchMixin",
+    "client.roulette.RouletteDevilHandMixin",
+    "client.roulette.RouletteDevilVisibilityMixin"
+  ]
+}
